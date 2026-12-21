@@ -11,7 +11,7 @@ apps:                    # from Flathub; app ids: https://docs.linuxlive.com/spe
   - vlc
   - steam
   - obs-studio
-  packages:
+packages:
   - network-manager
 branding:
   wallpaper: assets/wallpaper.png   # PNG, at least 1280x720, with one strong colour
