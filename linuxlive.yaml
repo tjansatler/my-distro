@@ -10,7 +10,9 @@ apps:                    # from Flathub; app ids: https://docs.linuxlive.com/spe
   - firefox
   - vlc
   - steam
-  - obs-studio   
+  - obs-studio
+  packages:
+  - network-manager
 branding:
   wallpaper: assets/wallpaper.png   # PNG, at least 1280x720, with one strong colour
   logo: assets/NovaOslogo-512.png          # square PNG of 128, 256 or 512 pixels
